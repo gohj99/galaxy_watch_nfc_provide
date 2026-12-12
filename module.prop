@@ -1,6 +1,7 @@
 id=galaxy_watch_nfc_provide
 name=Galaxy Watch NFC Provide
-version=1.0.8
-versionCode=108
+version=1.0.9
+versionCode=109
 author=gohj99
 description=Device-derived NFC polling with editable NXP and Samsung routing configuration copies managed by Magic Mount-rs, plus optional guarded UID tooling.
+updateJson=https://raw.githubusercontent.com/gohj99/galaxy_watch_nfc_provide/master/update.json
